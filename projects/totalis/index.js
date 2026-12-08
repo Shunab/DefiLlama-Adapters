@@ -14,5 +14,5 @@ module.exports = {
       tokens: [ADDRESSES.hyperliquid.USDC],
     }),
   },
-  methodology: 'TVL is USDC held in the Totalis RFQ vaults on HyperEVM. That balance is maker capital and user cash locked in the vaults.',
+  methodology: 'TVL is USDC held in the Totalis RFQ vaults on HyperEVM. That balance is maker capital, open user stakes and accrued protocol fees.',
 }
